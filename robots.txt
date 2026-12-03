@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lisa0252.github.io/sitemap.xml
